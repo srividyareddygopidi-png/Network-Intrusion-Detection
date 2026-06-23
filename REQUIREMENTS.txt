@@ -1,0 +1,8 @@
+
+#network_intrusion_detection
+pandas
+numpy
+matplotlib
+scikit-learn
+network_intrusion_dataset
+visualization
